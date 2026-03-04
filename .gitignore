@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Application Configs
+smash_converter_config.json
+unity_exporter_config.json
+anim_preview_config.json
+
+# Log Files
+*.log
+blender_out.txt
+
+# Generated Output Directories
+Output/
+RoyUnityPackage/
+RoyUnityPackageFast/
+EmptyAnim/
+*.rar
+*.zip
+
+# Test Blend Files
+*.blend
+*.blend1
